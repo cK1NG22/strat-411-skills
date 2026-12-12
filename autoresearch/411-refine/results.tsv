@@ -1,0 +1,3 @@
+iteration	commit	phase_score	holistic_score	combined_score	target_phase	run_type	status	description
+000	355fe21	0.494	0.650	0.572	all	full	baseline	Initial baseline — weakest: Phase 6 KPI 4 (.docx structure) 0/3, Phase 2 KPI 2 (CONFIRMED needs on-page evidence) 0/4. 5 failure patterns logged.
+001	e9040a7	0.854	0.800	0.827	all	full	keep	Rendering Contract (8 lines before §Output Format) — forces all 7 sections inline. Pattern #1 (exec-summary-only) fully eliminated. Δ combined +0.255.
