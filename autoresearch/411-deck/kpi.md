@@ -46,7 +46,7 @@
 - **Isolation:** no
 - **Isolation method:** N/A (depends on Phase 2's layout plan)
 - **KPIs:**
-  1. A .pptx file is written to a path under ~/Claude/ (not ~/Desktop/) and the path is reported in the output.
+  1. A .pptx file is written to a path under the case's folder in `~/School/` (not ~/Desktop/) and the path is reported in the output.
   2. Every data slide in the produced .pptx faithfully renders the content from the spec: leadline text matches the spec verbatim, callout items match the spec verbatim (in spec order), footnotes and source line match the spec verbatim.
   3. Each chart's data matches the spec's data table exactly — same row/column count, same values, same axis labels, same data labels per spec instructions.
   4. Sensitivity slides (listed in sensitivity_slides) render the spec's range data visually (scenario bands / tornado / sensitivity table); single-point renderings of sensitivity slides fail this KPI.
