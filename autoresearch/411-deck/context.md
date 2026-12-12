@@ -24,7 +24,7 @@ Respond: "This skill never infers strategic intent. Stop and flag the ambiguity 
 
 ## Output expectations
 
-- Final .pptx written to a path under `~/Claude/` (never `~/Desktop/`)
+- Final .pptx written to a path under `~/School/` (never `~/Desktop/`)
 - Final report must include: slide count, passed/failed QA checks, auto-fixes applied, absolute output path
 - Any fatal spec defect halts production with a clear "halted because X" message, not a partial deck
 
